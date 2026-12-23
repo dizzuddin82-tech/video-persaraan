@@ -1,0 +1,96 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@300;400;600&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle, #263044, #080d17 75%);
+  color: #f5eee1;
+  font-family: 'Montserrat', sans-serif;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero {
+  padding: 40px 20px;
+  animation: fadeIn 2s ease;
+}
+
+.eyebrow {
+  color: #d5b477;
+  letter-spacing: 6px;
+  font-size: 12px;
+}
+
+h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(35px, 6vw, 75px);
+  line-height: 1.15;
+  margin: 35px 0;
+}
+
+h3 {
+  color: #d5b477;
+  letter-spacing: 3px;
+  font-size: 13px;
+  line-height: 2;
+}
+
+.line {
+  width: 130px;
+  height: 2px;
+  background: #d5b477;
+  margin: 40px auto;
+}
+
+.tagline {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 30px;
+  font-style: italic;
+}
+
+button {
+  margin-top: 35px;
+  padding: 17px 40px;
+  background: transparent;
+  color: #d5b477;
+  border: 1px solid #d5b477;
+  letter-spacing: 3px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #d5b477;
+  color: #080d17;
+}
+
+#video {
+  padding: 30px;
+}
+
+#photo {
+  max-width: 90vw;
+  max-height: 65vh;
+  border: 2px solid #d5b477;
+}
+
+.hidden {
+  display: none;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

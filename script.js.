@@ -1,0 +1,49 @@
+
+const photos = [
+  "assets/gambar-01.jpg",
+  "assets/gambar-02.jpg",
+  "assets/gambar-03.jpg",
+  "assets/gambar-04.jpg",
+  "assets/gambar-05.jpg",
+  "assets/gambar-06.jpg",
+  "assets/gambar-07.jpg",
+  "assets/gambar-08.jpg",
+  "assets/gambar-09.jpg",
+  "assets/gambar-10.jpg",
+  "assets/gambar-11.jpg",
+  "assets/gambar-12.jpg"
+];
+
+let current = 0;
+
+function startVideo() {
+  document.querySelector(".hero").classList.add("hidden");
+  document.getElementById("video").classList.remove("hidden");
+  showPhoto();
+}
+
+function showPhoto() {
+  document.getElementById("photo").src = photos[current];
+
+  const captions = [
+    "Permulaan sebuah perjalanan",
+    "Dedikasi dalam perkhidmatan",
+    "Memimpin dengan komitmen",
+    "Bersama warga jabatan",
+    "Kenangan yang bermakna",
+    "Menghargai setiap sumbangan"
+  ];
+
+  document.getElementById("caption").textContent =
+    captions[current % captions.length];
+}
+
+function nextPhoto() {
+  current++;
+
+  if (current >= photos.length) {
+    current = 0;
+  }
+
+  showPhoto();
+}
